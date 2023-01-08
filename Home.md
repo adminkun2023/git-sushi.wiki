@@ -1,2 +1,2 @@
-Welcome to the git-sushi wiki!
-テストします。
+### Welcome to the git-sushi wiki!
+### テストします。
